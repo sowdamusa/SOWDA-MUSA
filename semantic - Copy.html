@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>semantic html PAGES</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+    <header>
+        <P>TITLE</P>
+        <h1 id="title">my semantic website</h1>
+        <p id="subtitle">learning semantic  HTML</p>
+        <script type="text/javascript">
+            let subtitle= document.getElementById("subtitle");
+            subtitle.innerHTML="LEARNING HTML SEMANTIC";
+        </script>
+    </header>
+    <nav class="navbar">
+        <a href="#">Home</a>
+        <div class="Dropdown">
+            <a href="#">About</a>
+            <div class="Dropdown-content">
+                <a href="#">our clothes</a>
+                <a href="#">our open hours</a>
+                <a href="#">our cloth types</a>
+            </div>
+        </div>
+        <div class="dropdown">
+            <a href="#">contact</a>
+            <div class="dropdown2-content">
+                <a href="#">email</a>
+                <a href="#">phone</a>
+            </div>
+        </div>
+    </nav><button id="btn">click me</button>
+    <p id="text">hi there</p>
+
+    <script type="text/javascript">
+        let text= document.getElementById("text");
+        let btn= document.getElementById("btn");
+        btn.addEventListener("click",function(){
+            text.textContent="hello";
+            text.style.color="red";
+            btn.style.backgroundColor="green";
+            text.style.fontSize="25px";
+            btn.style.fontSize="20px";
+            btn.style.padding="20px";
+
+        });
+    </script>
+    <p>hello world</p>
+
+   <main>
+    <section>
+        <h2>main section</h2>
+        <article>
+            <h3>article one</h3>
+            <p>this is the first article</p>
+            <figure>
+                 <img src="WhatsApp Image 2026-02-10 at 14.43.11.jpeg" width="600px">
+                <figcaption>sample image caption</figcaption>
+            </figure>
+        </article>
+        <article>
+            <h3>article two</h3>
+            <p>this is the second article</p>
+
+        </article>
+
+    </section>
+    <aside>
+        <h3>sidebar</h3>
+        <p>related links or info here.</p>
+
+    </aside><br><br>
+    
+   </main> 
+   <script type="text/javascript">
+    let title=document.getElementById("title");
+
+    title.innerHTML="<span>SEMANTIC PAGE</span>";
+   </script>
+   <footer>
+    <p>&copy;2026 my website</p>
+   </footer>
+</body>
+</html>

@@ -1,0 +1,91 @@
+<html><head><title>my website</title>
+<style>
+    body{
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+   background-color: white; 
+   margin: 30px;
+   padding: 20px;
+    }
+    header{
+        background-color: white;
+        color: pink;
+        padding: 20px;
+        text-align: center;
+    }
+    nav a{
+        color: green;
+        padding: 10px 20px;
+        text-decoration: solid;
+        font-weight: bold;
+        
+    }
+    nav a:hover {
+    text-decoration: #333;
+    }
+    .container{
+        
+        color: white;
+        padding: 20px;
+        background-color:rgb(55, 92, 44);
+        
+        text-align: center;
+    }
+    footer{
+        background-color:pink;
+        color: white;
+        
+        padding:15px 0;
+        position: relative;
+        width: 100%;
+        bottom: 0;
+        
+
+    }
+    button{
+        background-color:red;
+        color:white;
+        padding: 10px 20px;
+        border:none;
+        
+    }
+</style></head>
+<body>
+    <header>
+        <h1>kyu website</h1>
+        <nav><img src="kyu_logosmall2.png" width="60px" height="60px">
+            <a href="#">HOME</a>
+            <a href="#">ABOUT KYU</a>
+            <a href="#">ACADEMICS</a>
+            <a href="#">ADMISSIONS</a>
+            <a href="#">RESOURCES </a>
+            <a href="#">LIBRARY</a>
+            <a href="#">STUDENTS</a>
+            <a href="#">CONTACTS</a>
+        </nav>
+    </header>
+    <main>
+        <div class="container">
+            <h4>home>Masomo</h4>
+            <h2>masomo portal</h2>
+            <h4>Academics</h4>
+
+        </div><br/>
+        <button id="btn">learn more</button>
+        <script type="text/javascript">
+            document.getElementById("btn").onclick=function(){
+                this.style.background="purple";
+        }
+        </script><br/>
+        <script type="text/javascript">
+            function darkMode(){
+                document.body.style.background="black";
+                document.body.style.color="white";
+            }
+       <br/> </script>
+    </main>
+    <footer>
+        <p style="color: orange;">kirinyaga university is ISO 9001 2015 certified.</p>
+   copyright &copy;2026 kirinyaga university.All rights<br/> reserved<br/>
+innovative technology for dynamic world..!</footer>
+</body>
+</html>

@@ -1,0 +1,92 @@
+body{
+    line-height: 1.6;
+}
+header{
+    background: #333;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    
+}
+.navbar{
+   color: white; 
+   margin: 0 10PX;
+   text-decoration: none;
+   flex-direction: row;
+   display: flex;
+   gap: 20px;
+}
+nav a:hover{
+    text-decoration: underline;
+}
+main{
+    display: flex;
+    padding: 20px;
+
+}
+section{
+    flex: 2;
+    margin-right: 20px;
+
+}
+article{
+    background: blueviolet;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 15px;
+
+}
+aside{
+    flex: 1;
+    background: blueviolet;
+    padding: 15px;
+    border-radius: 5px;
+
+}
+figure{
+    margin: 10px 0;
+    text-align: center;
+}
+figcaption{
+  font-size: 0.9em;  
+  color: #555;
+
+}
+footer{
+    background:#333;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+}
+.dropdown-content a {
+  display: flex;
+  padding: 10px;
+  color: white;
+}
+.dropdown {
+  display: flex;
+  position: relative;
+  flex-direction: column;
+}
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background:blueviolet;
+  min-width: 120px;}
+  .dropdown:hover .dropdown-content {
+  display: flex;
+  flex-direction: column;
+}
+.dropdown-content a:hover {
+  background: #999;
+}
+  button{
+    background-color: blue;
+  }          
+@media (max-width:600px){
+    aside{
+        flex-direction: column;
+    }
+
+}
